@@ -1,0 +1,103 @@
+/* Page specific styles */
+.container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 100px;
+   margin: 50px;
+
+}
+.card{
+   width: 325px;
+   background-color: #f4f4f4;
+   border-radius: 10px;
+   box-shadow: 0px 2px 4px rgba(0, 0, 0, .3);
+   overflow: hidden;
+   transition: transform 0.6s ease;
+
+}
+.card{
+  transform: translateY(-20px);
+ 
+ }
+.card img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  
+}
+.card-content{
+   padding: 20px;
+}
+.card-content h1{
+   font-size: 24px;
+   margin-bottom: 10px;
+}
+.card-content p{
+   font-size: 15px;
+   color: #666;
+   margin-bottom: 20px;
+}
+
+
+/* Footer start styles */
+.footer {
+    background:#8299b0; 
+    color: var(--white); 
+    padding: 2rem 0; 
+}
+
+.footer .box-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 1rem;
+}
+
+.footer .box {
+    flex: 1 1 25rem; 
+    margin-right: 1rem; 
+}
+
+.footer .box h3 {
+    font-size: 2.2rem;
+    color: var(--orange);
+    padding: 1rem 0;
+}
+
+.footer .box p,
+.footer .box a {
+    font-size: 1.4rem;
+    color: var(--white);
+    line-height: 1.6; 
+    padding: 0.5rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.footer .box a:hover {
+    color: var(--orange);
+}
+
+.footer .box a i {
+    font-size: 1.5rem;
+    color: var(--orange);
+    padding-right: 0.5rem;
+}
+
+.footer .credits {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.3);
+    text-align: center;
+    font-size: 1.6rem;
+}
+
+.footer .credits span {
+    color: var(--orange);
+}
+
+/* Footer ends styles */
+

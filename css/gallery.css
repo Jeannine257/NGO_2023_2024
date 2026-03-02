@@ -1,0 +1,157 @@
+/* Page specific styles */
+.gallery{
+    background: url(images/gallery-bg.png) no-repeat;
+    background-size: cover; 
+  }
+  
+  .gallery .gallery-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 2rem;
+  }
+  
+  .gallery .gallery-container .box{
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .gallery .gallery-container .box img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+  
+  .gallery .gallery-container .box:hover img{
+    transform: scale(0.8) rotate(-25deg);
+  }
+  
+  .gallery .gallery-container .box .icon{
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0; left: 0;
+    z-index: 10;
+    height: 100%;
+    width: 100%;
+    background: rgba(0,0,0,.4);
+    display: none;
+  }
+  
+  .gallery .gallery-container .box .icon i{
+    font-size: 6rem;
+    color: var(--white);
+  }
+  
+  .gallery .gallery-container .box:hover .icon{
+    display: flex;
+  }
+  
+
+.footer {
+    background: var(--pink); 
+    color: var(--white); 
+    padding: 2rem 0; 
+}
+
+.footer .box-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 1rem;
+}
+
+.footer .box {
+    flex: 1 1 25rem; 
+    margin-right: 1rem; 
+}
+
+.footer .box h3 {
+    font-size: 2.2rem;
+    color: var(--orange);
+    padding: 1rem 0;
+}
+
+.footer .box p,
+.footer .box a {
+    font-size: 1.4rem;
+    color: var(--white);
+    line-height: 1.6; 
+    padding: 0.5rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.footer .box a:hover {
+    color: var(--orange);
+}
+
+.footer .box a i {
+    font-size: 1.5rem;
+    color: var(--orange);
+    padding-right: 0.5rem;
+}
+
+.footer .credits {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.3);
+    text-align: center;
+    font-size: 1.6rem;
+}
+
+.footer .credits span {
+    color: var(--orange);
+}
+
+/* Footer ends styles */
+
+/* media query starts */
+
+@media ( max-width:991px) {
+    html{
+        font-size: 55%;
+    }
+    .header{
+        padding: 2rem 3rem;
+    }
+    .section {
+        padding: 3rem;
+      }
+}
+
+
+@media ( max-width:768px) {
+   #menu-btn{
+    display: inline-block;
+   }
+   .header .navbar{
+    position: absolute;
+    top: 110%;right: -110%;
+    width: 30rem;
+    box-shadow: var(--box-shadow);
+    border-radius: .5rem;
+    background: var(--white);
+}
+.header .navbar .active{
+    right: 2rem;
+    transition: .4s linear
+}
+.header .navbar a{
+ font-size: 2rem;
+ margin: 2rem 2.5rem;
+ display: block;
+}
+.home.content h3{
+  font-size: 4.5rem;
+}
+}
+@media ( max-width:450px){
+    html{
+        font-size: 50%;
+    }
+    .home.content h3{
+        font-size: 3.5rem;
+      }
+}
